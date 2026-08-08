@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="A sweet, romantic love request for Panda" />
+    <title>Hey Panda 🐼❤️</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Quicksand:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+
+    <button class="music-toggle" id="musicToggle" type="button" aria-pressed="false">
+      <span class="music-icon">♫</span>
+      <span class="music-label">Music</span>
+    </button>
+
+    <main class="page-shell">
+      <section class="hero card reveal" id="heroSection">
+        <div class="panda-illustration" aria-hidden="true">
+          <div class="ear ear-left"></div>
+          <div class="ear ear-right"></div>
+          <div class="face">
+            <div class="eye eye-left"></div>
+            <div class="eye eye-right"></div>
+            <div class="nose"></div>
+            <div class="blush blush-left"></div>
+            <div class="blush blush-right"></div>
+          </div>
+        </div>
+
+        <h1>Hey Panda 🐼❤️</h1>
+        <p class="intro-text" id="introText">I have a very important question for you...</p>
+        <div class="question-box" id="questionBox" aria-live="polite"></div>
+
+        <div class="action-group">
+          <button class="btn btn-primary" id="yesBtn" type="button">Yes, obviously ❤️</button>
+          <button class="btn btn-secondary" id="thinkBtn" type="button">Let me think... 🙈</button>
+        </div>
+
+        <div class="status-note" id="statusNote"></div>
+      </section>
+
+      <section class="card reveal result-card" id="resultCard" hidden>
+        <h2 id="resultTitle">YAYYYYY! 🥹❤️</h2>
+        <p id="resultSubtitle">I knew my Panda couldn't resist me. 🐼❤️</p>
+
+        <div class="gift-grid">
+          <article class="gift-card">
+            <div class="gift-icon">❤️</div>
+            <h3>LOVE</h3>
+            <p>Unlimited please.</p>
+          </article>
+          <article class="gift-card">
+            <div class="gift-icon">🤗</div>
+            <h3>HUGS</h3>
+            <p>At least 1000.</p>
+          </article>
+          <article class="gift-card">
+            <div class="gift-icon">💋</div>
+            <h3>KISSES</h3>
+            <p>Okay... maybe more than 1000.</p>
+          </article>
+        </div>
+
+        <button class="btn btn-primary full-width" id="fullRequestBtn" type="button">Give Me Everything ❤️</button>
+      </section>
+
+      <section class="card reveal counters-section" id="counterSection">
+        <h2>Things I Want From Panda</h2>
+        <div class="counters">
+          <article class="counter-card">
+            <span class="counter-label">❤️ Love</span>
+            <strong class="counter-number" data-target="999" data-suffix="+">0</strong>
+            <span class="counter-range">0 → ∞</span>
+          </article>
+          <article class="counter-card">
+            <span class="counter-label">🤗 Hugs</span>
+            <strong class="counter-number" data-target="1000" data-suffix="+">0</strong>
+            <span class="counter-range">0 → 1000+</span>
+          </article>
+          <article class="counter-card">
+            <span class="counter-label">💋 Kisses</span>
+            <strong class="counter-number" data-target="999" data-suffix="+">0</strong>
+            <span class="counter-range">0 → ∞</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="card reveal letter-section">
+        <h2>A tiny note for you</h2>
+        <div class="letter-card">
+          <p>
+            Panda,<br /><br />
+            I don't need anything fancy.<br />
+            Just a little bit of your love,<br />
+            a lot of your hugs,<br />
+            and an unreasonable amount of your kisses. ❤️<br /><br />
+            Deal? 🐼
+          </p>
+          <div class="heart-bubble">❤️</div>
+        </div>
+      </section>
+
+      <section class="card reveal final-section">
+        <h2>One Last Question...</h2>
+        <p class="final-question">Will you always be my Panda? 🐼❤️</p>
+        <div class="action-group">
+          <button class="btn btn-primary" id="finalYesBtn" type="button">YES ❤️</button>
+          <button class="btn btn-secondary" id="finalCourseBtn" type="button">OF COURSE 🥺</button>
+        </div>
+      </section>
+    </main>
+
+    <div class="floating-layer" id="floatingLayer" aria-hidden="true"></div>
+    <div class="tiny-messages" id="tinyMessages" aria-live="polite"></div>
+
+    <div class="overlay" id="overlay" hidden>
+      <div class="overlay-card">
+        <p class="overlay-title">Then it's official. ❤️</p>
+        <p class="overlay-text">You're stuck with me now, Panda. 🐼</p>
+        <p class="overlay-text large">Love ❤️ Hugs 🤗 Kisses 💋<br />All requested successfully!</p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
